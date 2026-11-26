@@ -188,4 +188,4 @@ Best W&B sweep run (20 epochs): GELU + Nadam, lr 0.05, cosine → 86.58% val / 8
 
 ## Acknowledgment
 
-The implementation builds on the template code provided with the assignment (`vgg6.py`). An AI assistant was used for help with code structure, debugging and W&B setup. [Adjust to course policy.]
+The implementation builds on the template code provided with the assignment (`vgg6.py`). An AI assistant was used for help with code structure, debugging and W&B setup.
